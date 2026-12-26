@@ -1,0 +1,5 @@
+# Reproducible CPU installation on Windows x64 and Linux x86-64, Python 3.12.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu ; platform_system != "Darwin"
+torch==2.11.0 ; platform_system == "Darwin"
+numpy==2.5.4

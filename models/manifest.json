@@ -1,0 +1,34 @@
+{
+  "harmonic09/minivoice.bin": {
+    "bytes": 28033129,
+    "sha256": "10c5959534d35fb71004ce4ae50df8ba1e2622161291a781fc42e90027842182"
+  },
+  "harmonic09/minivoice.exe": {
+    "bytes": 485376,
+    "sha256": "de282c992a86b071609b95c0090b28061b2d79d2047147089a85aea1d2a74f73"
+  },
+  "mixed02/minivoice.bin": {
+    "bytes": 10874791,
+    "sha256": "54d378e1c9cb4d90f66ba26f0307448f537e96c0b78c5ca1d8e86057d8b87eeb"
+  },
+  "mixed02/minivoice.exe": {
+    "bytes": 485376,
+    "sha256": "de282c992a86b071609b95c0090b28061b2d79d2047147089a85aea1d2a74f73"
+  },
+  "trial3/detail.pt": {
+    "bytes": 15369,
+    "sha256": "81f5a85264f4b401f97490ed9828b6bf5b4c7e8d18d82fc1b5809687ea54465a"
+  },
+  "trial3/weights.pt": {
+    "bytes": 46272123,
+    "sha256": "f737260e703d94eeb7c6a2be274a2a113fd66320c35a646cefb4e402aa421b59"
+  },
+  "trial3-int8/detail.pt": {
+    "bytes": 7241,
+    "sha256": "5f1d0980b44d5f9fa5eb0a8b7627a343e8321a6c0c850ba84d8b3883c69b38ed"
+  },
+  "trial3-int8/weights.pt": {
+    "bytes": 11998295,
+    "sha256": "420a0ade21a8993869fec51c790cff77ba655608298594d5f3654a15bd1b14d6"
+  }
+}

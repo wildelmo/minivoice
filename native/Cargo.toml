@@ -1,0 +1,11 @@
+[package]
+name = "minivoice"
+license = "Apache-2.0"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
