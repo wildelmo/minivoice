@@ -62,6 +62,10 @@ The networks were trained from random initialization on synthetic English narrat
 
 [Model notes](MODEL_CARD.md) cover training, evaluation and limitations. This repository contains the inference code and released weights. Training recordings, training infrastructure and intermediate checkpoints remain outside this distribution.
 
+## Roadmap
+
+**Mini Voice 2.0 RC1** is the first internal candidate for evaluation. Read the [RC1 results and original design](docs/mini-voice-2.0.md). The download still contains Mini Voice 1.0. RC1 weights and audio remain private.
+
 ## Development
 
 Run `python -m unittest discover -s tests` in the configured environment. The optional Rust implementation has no external crate dependencies. Run `cargo test --manifest-path native/Cargo.toml` or `cargo build --release --locked --manifest-path native/Cargo.toml`. To test a rebuilt executable, put it beside the matching native model file in a separate folder. The published file sizes and SHA-256 digests are in [models/manifest.json](models/manifest.json).
