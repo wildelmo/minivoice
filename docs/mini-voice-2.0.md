@@ -2,9 +2,9 @@
 
 ## RC1 · December 29, 2026
 
-We chose **Voice 1** as the first release candidate for internal testing.
-Its single 21.83 MB file combines two pronunciation readers with one speech
-network and runs offline on a CPU. Mini Voice 1.0 remains the public release.
+We chose **Voice 1** as the first release candidate for evaluation.
+Its native 21.71 MB file combines two pronunciation readers with one speech
+network and runs offline on a CPU. Mini Voice 1.0 remains the stable release.
 
 ### What changed
 
@@ -27,9 +27,9 @@ measurable endings, including 5 of 12 questions. Question inflection and
 overall naturalness still need work. We plan to use RC1 as the reference
 for future voice fidelity comparisons.
 
-The candidate contains 21,832,014 bytes. Its SHA-256 digest is
+The original Python export contains 21,832,014 bytes. Its SHA-256 digest is
 `a1b2c5a028989590fe75f691acbe57e1cb3e289d346802def8565c29501fcd4e`.
-The public download contains the 1.0 models and programs only.
+Get the [native RC1 ZIP](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc1/mini-voice-2.0-rc1-windows-x64.zip) and read the [model card](../rc1/MODEL_CARD.md) for its fingerprint.
 
 ---
 

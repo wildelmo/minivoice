@@ -1,5 +1,11 @@
 # Mini Voice
 
+**[Download 2.0 RC1 for Windows x64](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc1/mini-voice-2.0-rc1-windows-x64.zip)** · [Model card](rc1/MODEL_CARD.md) · [Rust library and CLI](rc1/README.md) · [Design](docs/mini-voice-2.0.md)
+
+Extract the release ZIP and keep `minivoice.exe` beside `minivoice.bin`. The RC1 model is available in the release asset. The instructions below cover the stable 1.0 release.
+
+## Mini Voice 1.0
+
 Mini Voice turns English text into speech on a CPU. Paste a script into the local reader, compare six versions of the same voice, and save a WAV. The smallest Trial 3 variant uses **12 MB of model weights**. After installation, synthesis works offline without a GPU, a cloud account, or a separate speech service.
 
 [Download the ZIP](https://github.com/wildelmo/minivoice/archive/refs/heads/main.zip) and extract it, or clone the repository. The weights are ordinary Git files. No Git LFS download is required.
@@ -61,10 +67,6 @@ The networks were trained from random initialization on synthetic English narrat
 4. Griffin–Lim reconstructs the waveform. The INT8 variants store most weights as signed bytes and expand one layer at a time for floating-point CPU calculations.
 
 [Model notes](MODEL_CARD.md) cover training, evaluation and limitations. This repository contains the inference code and released weights. Training recordings, training infrastructure and intermediate checkpoints remain outside this distribution.
-
-## Roadmap
-
-**Mini Voice 2.0 RC1** is the first internal candidate for evaluation. Read the [RC1 results and original design](docs/mini-voice-2.0.md). The download still contains Mini Voice 1.0. RC1 weights and audio remain private.
 
 ## Development
 

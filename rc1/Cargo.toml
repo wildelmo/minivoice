@@ -1,0 +1,19 @@
+[package]
+name = "minivoice"
+version = "2.0.0-rc.1"
+edition = "2021"
+publish = false
+autobins = false
+default-run = "minivoice"
+
+[dependencies]
+sha2 = "0.10.9"
+
+[[bin]]
+name = "minivoice"
+path = "src/cli.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
