@@ -58,3 +58,6 @@ Thumbs.db
 !models/harmonic09/minivoice.bin
 !models/harmonic09/minivoice.exe
 !rc1/minivoice.exe
+!rc2/models/voice.bin
+!rc2/models/finisher.pt
+!rc2/models/forms.pt

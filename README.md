@@ -1,8 +1,14 @@
 # Mini Voice
 
-**[Download 2.0 RC1 for Windows x64](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc1/mini-voice-2.0-rc1-windows-x64.zip)** · [Model card](rc1/MODEL_CARD.md) · [Rust library and CLI](rc1/README.md) · [Design](docs/mini-voice-2.0.md)
+**The current version is 2.0 RC2.** It turns English text into speech on your own computer, offline, without a GPU. It sounds clearer than RC1, reads long sentences smoothly and uses context for words such as "tears".
 
-Extract the release ZIP and keep `minivoice.exe` beside `minivoice.bin`. The RC1 model is available in the release asset. The instructions below cover the stable 1.0 release.
+| Version | What you need | Get it |
+|---|---|---|
+| **2.0 RC2**, current | Python 3.12 | [Download](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc2/mini-voice-2.0-rc2-python.zip) · [Setup guide](rc2/README.md) · [Model card](rc2/MODEL_CARD.md) |
+| 2.0 RC1 | Windows x64 only | [Download](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc1/mini-voice-2.0-rc1-windows-x64.zip) · [Rust library and CLI](rc1/README.md) · [Model card](rc1/MODEL_CARD.md) |
+| 1.0, stable | Windows x64 or Python 3.12 | Instructions below |
+
+Both 2.0 versions are release candidates. See the [2.0 notes and design](docs/mini-voice-2.0.md).
 
 ## Mini Voice 1.0
 

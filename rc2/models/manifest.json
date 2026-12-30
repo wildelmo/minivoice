@@ -1,0 +1,14 @@
+{
+  "voice.bin": {
+    "bytes": 21832014,
+    "sha256": "a1b2c5a028989590fe75f691acbe57e1cb3e289d346802def8565c29501fcd4e"
+  },
+  "finisher.pt": {
+    "bytes": 4512952,
+    "sha256": "6c3f6072ea7705c75c184eb95cac29111305f76716e9b30d62c848b94a7c00ae"
+  },
+  "forms.pt": {
+    "bytes": 1482047,
+    "sha256": "da1ac6efe728b40a0433d864a8e1806ffec1aebe9eceb5d86b928770c9cc917d"
+  }
+}

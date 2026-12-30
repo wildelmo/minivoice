@@ -1,5 +1,12 @@
 # Mini Voice 2.0
 
+## RC2 · December 30, 2026
+
+RC2 keeps RC1's voice unchanged and adds a small network that restores fine
+detail, speaks whole sentences in one pass and uses context for words such as
+"tears". It runs in Python. The native runtime still uses RC1.
+Read the [model card](../rc2/MODEL_CARD.md) and [setup guide](../rc2/README.md).
+
 ## RC1 · December 29, 2026
 
 We chose **Voice 1** as the first release candidate for evaluation.
