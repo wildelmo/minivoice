@@ -1,5 +1,12 @@
 # Mini Voice 2.0
 
+## 2.0 · December 31, 2026
+
+The release keeps RC2's sound and adds a Windows program, everyday text such as
+"Dr.", "$20" and phone numbers, and thousands of words that earlier versions had
+skipped in training. Every weight matrix is now stored as INT8, in one 22 MB file.
+Read the [model card](../v2/MODEL_CARD.md) and [guide](../v2/README.md).
+
 ## RC2 · December 30, 2026
 
 RC2 keeps RC1's voice unchanged and adds a small network that restores fine

@@ -1,14 +1,18 @@
 # Mini Voice
 
-**The current version is 2.0 RC2.** It turns English text into speech on your own computer, offline, without a GPU. It sounds clearer than RC1, reads long sentences smoothly and uses context for words such as "tears".
+**The current version is 2.0.** It reads English text aloud on your own Windows PC, offline, without a GPU. Download the ZIP, double-click **mini-voice.exe** and paste your text. There is nothing to install.
 
-| Version | What you need | Get it |
+**[Download Mini Voice 2.0 for Windows](https://github.com/wildelmo/minivoice/releases/download/v2.0/mini-voice-2.0-windows-x64.zip)** · [Guide](v2/README.md) · [Model card](v2/MODEL_CARD.md)
+
+The whole voice is one 22 MB file. It has no pronunciation list beside it. This is an AI voice, so say so when you share its recordings.
+
+| Earlier version | What you need | Get it |
 |---|---|---|
-| **2.0 RC2**, current | Python 3.12 | [Download](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc2/mini-voice-2.0-rc2-python.zip) · [Setup guide](rc2/README.md) · [Model card](rc2/MODEL_CARD.md) |
+| 2.0 RC2 | Python 3.12 | [Download](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc2/mini-voice-2.0-rc2-python.zip) · [Setup guide](rc2/README.md) · [Model card](rc2/MODEL_CARD.md) |
 | 2.0 RC1 | Windows x64 only | [Download](https://github.com/wildelmo/minivoice/releases/download/v2.0-rc1/mini-voice-2.0-rc1-windows-x64.zip) · [Rust library and CLI](rc1/README.md) · [Model card](rc1/MODEL_CARD.md) |
-| 1.0, stable | Windows x64 or Python 3.12 | Instructions below |
+| 1.0 | Windows x64 or Python 3.12 | Instructions below |
 
-Both 2.0 versions are release candidates. See the [2.0 notes and design](docs/mini-voice-2.0.md).
+See the [2.0 notes and design](docs/mini-voice-2.0.md) for how it developed.
 
 ## Mini Voice 1.0
 
